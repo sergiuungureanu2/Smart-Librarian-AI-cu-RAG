@@ -1,0 +1,74 @@
+[
+  {
+    "title": "The Hobbit",
+    "themes": ["aventură", "prieteni", "fantezie", "curaj"],
+    "short_summary": "Bilbo pornește într-o expediție cu piticii pentru a-și recăpăta comoara de la dragonul Smaug; descoperă curajul și prietenia.",
+    "full_summary": "Bilbo Baggins, un hobbit comod, este convins de vrăjitorul Gandalf să se alăture unei cete de pitici într-o călătorie periculoasă. Pe drum, el învață să-și depășească fricile, întâlnind troli, elfi și creaturi ciudate.\nPe măsură ce se apropie de Muntele Singuratic, Bilbo dovedește ingeniozitate și loialitate, devenind un membru esențial al echipei. Povestea explorează tema curajului tăcut, a prieteniei și a alegerilor morale."
+  },
+  {
+    "title": "1984",
+    "themes": ["distopie", "libertate", "manipulare", "supraveghere"],
+    "short_summary": "Winston se revoltă în secret împotriva regimului totalitar al lui Big Brother într-o lume de supraveghere constantă.",
+    "full_summary": "În Oceania, statul controlează limbajul, istoria și intimitatea. Winston Smith încearcă să-și păstreze gândurile libere într-un climat al fricii.\nRelația lui interzisă cu Julia devine un act de rebeliune, dar sistemul îi vânează cu o eficiență rece. Romanul examinează mecanismele manipulării și fragilitatea adevărului în fața puterii absolute."
+  },
+  {
+    "title": "Harry Potter and the Philosopher's Stone",
+    "themes": ["magie", "prieteni", "alegere", "curaj"],
+    "short_summary": "Un băiat descoperă că este vrăjitor, ajunge la Hogwarts și se confruntă cu primele semne ale unui rău vechi.",
+    "full_summary": "Harry, crescut în umbră, află la unsprezece ani că aparține lumii magice. La Hogwarts, legăturile cu Ron și Hermione îi dau încredere, în timp ce misterul Piatrei Filosofale îi pune la încercare.\nCartea explorează prietenia, curajul de a alege binele și puterea protecției oferite de dragoste."
+  },
+  {
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "themes": ["epic", "sacrificiu", "prietenie", "bine vs rău"],
+    "short_summary": "Un inel al puterii amenință lumea; o Frăție pornește să-l distrugă, luptând cu tentațiile și pericolele drumului.",
+    "full_summary": "Frodo moștenește Inelul și sarcina de a-l duce departe de Sauron. Alături de prieteni vechi și noi, străbate tărâmuri primejdioase.\nTema principală este povara responsabilității purtată de cei mici, puterea camaraderiei și costul moral al puterii absolute."
+  },
+  {
+    "title": "The Book Thief",
+    "themes": ["război", "umanitate", "cuvinte", "familie"],
+    "short_summary": "În Germania nazistă, o fată găsește refugiu în cărți, iar cuvintele devin scut și punte către oameni.",
+    "full_summary": "Moartea naratoare urmărește viața lui Liesel, care învață să citească și fură cărți pentru a supraviețui emoțional. Familia adoptivă ascunde un fugar evreu, iar comunitatea trăiește sub bombardamente.\nRomanul aduce în prim-plan rolul limbajului în a vindeca sau răni, subliniind demnitatea în vremuri crude."
+  },
+  {
+    "title": "All the Light We Cannot See",
+    "themes": ["război", "destin", "compasiune", "supraviețuire"],
+    "short_summary": "Viețile unei fete nevăzătoare și ale unui băiat german pasionat de radio se intersectează în haosul celui de-Al Doilea Război Mondial.",
+    "full_summary": "Marie-Laure și Werner trăiesc războiul din perspective opuse, dar sunt uniți de fascinația pentru semnale invizibile și speranță.\nPovestea arată cum micile alegeri și gesturi pot lumina întunericul, explorând empatia și rezistența în fața tragicului."
+  },
+  {
+    "title": "The Catcher in the Rye",
+    "themes": ["maturizare", "alienare", "identitate"],
+    "short_summary": "Holden Caulfield, deziluzionat, rătăcește prin New York căutând sens și onestitate într-o lume confuză.",
+    "full_summary": "Narațiunea introspectivă surprinde lupta adolescentului cu ipocrizia percepută și frica de maturizare.\nRelația lui cu sora mai mică aduce o notă de tandrețe și posibilitatea unui nou început."
+  },
+  {
+    "title": "The Name of the Wind",
+    "themes": ["fantezie", "geniu", "legendă", "povestire"],
+    "short_summary": "Kvothe își povestește viața: copil talentat, student la Universitate, muzician și arcanist în devenire.",
+    "full_summary": "Prin cadre de povestire, aflăm despre pierdere, ambiție și prețul cunoașterii.\nCartea explorează cum se nasc legendele și cât adevăr rămâne în spatele lor, între talent, noroc și perseverență."
+  },
+  {
+    "title": "The Kite Runner",
+    "themes": ["prietenie", "vină", "iertare", "diaspora"],
+    "short_summary": "Prieteniile din Kabul sunt puse la încercare de trădare și istorie, iar drumul către iertare durează o viață.",
+    "full_summary": "Amir își rememorează copilăria alături de Hassan și greșelile care i-au marcat destinele.\nAni mai târziu, revenirea într-o țară schimbată devine un act de curaj și o încercare de a repara trecutul."
+  },
+  {
+    "title": "A Game of Thrones",
+    "themes": ["fantezie", "politică", "loialitate", "putere"],
+    "short_summary": "Case nobile se confruntă pentru control într-un ținut unde iarna și amenințările vechi se apropie.",
+    "full_summary": "Intrigi, alianțe fragile și moralitate ambiguă definesc lupta pentru Tronul de Fier.\nCartea pune accent pe consecințele deciziilor și pe costul uman al ambiției."
+  },
+  {
+    "title": "Dune",
+    "themes": ["SF", "ecologie", "mesianism", "politică"],
+    "short_summary": "Pe planeta deșertică Arrakis, resursa-spice și profețiile locale se împletesc cu destinul tânărului Paul Atreides.",
+    "full_summary": "După trădare și exil, Paul se aliază cu fremenii, învățând ritmurile aspre ale deșertului.\nRomanul investighează relația om–ecosistem, mitul conducătorului providențial și pericolul viziunilor absolute."
+  },
+  {
+    "title": "The Road",
+    "themes": ["postapocaliptic", "supraviețuire", "paternitate", "speranță"],
+    "short_summary": "Un tată și un fiu străbat un peisaj ars, încercând să păstreze „focul” umanității.",
+    "full_summary": "Călătoria lor e marcată de lipsuri, amenințări și episoade de tandrețe discretă.\nTextul auster pune accent pe etică în absența societății și pe micile gesturi care țin vie speranța."
+  }
+]
